@@ -1,0 +1,83 @@
+/* ===========================
+   Dark Theme for WhatsApp Analyzer
+=========================== */
+
+/* Hide default Streamlit header/footer */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* App background */
+.stApp {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background: #1f1f1f;
+    color: #e0e0e0;
+}
+
+/* Sidebar titles and text */
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #ffffff;
+}
+
+/* Section headers */
+h1, h2, h3 {
+    color: #1db954;  /* Spotify green-like accent */
+    font-weight: 600;
+}
+
+/* Metrics styling */
+div[data-testid="stMetricValue"] {
+    color: #1db954;
+    font-weight: bold;
+    font-size: 26px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #cccccc;
+}
+
+/* DataFrame styling */
+.stDataFrame {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-radius: 10px;
+}
+
+/* Buttons */
+button[kind="primary"] {
+    background-color: #1db954;
+    color: #ffffff;
+}
+
+/* Matplotlib / Plotly charts */
+canvas, svg {
+    background-color: #121212 !important;
+}
+
+/* WordCloud images */
+img {
+    background-color: #121212;
+}
+
+/* Scrollbars (optional, dark style) */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+    background: #1f1f1f;
+}
