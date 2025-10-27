@@ -144,7 +144,7 @@ if uploaded_file is not None:
             prop = fm.FontProperties(fname=emoji_font_path)
             rcParams['font.family'] = prop.get_name()
 
-            # 👇 Now create the pie chart
+           #create the pie chart
             fig, ax = plt.subplots(figsize=(6, 6))
             wedges, texts, autotexts = ax.pie(
                 emoji_df[1].head(),
@@ -157,4 +157,5 @@ if uploaded_file is not None:
                 t.set_fontsize(20)
 
             plt.tight_layout()
+
             st.pyplot(fig)
